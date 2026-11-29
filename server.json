@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.eezly/nana",
   "title": "Nana",
-  "description": "Real shelf prices, deals and grocery carts at major chains in Canada, the US, France and the UK.",
+  "description": "Real shelf prices, deals and grocery carts at major chains in the US, Canada, the UK and France.",
   "version": "3.0.0",
   "websiteUrl": "https://eezly.app",
   "icons": [

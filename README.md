@@ -4,12 +4,12 @@
 
 # Nana: grocery prices, deals and carts for your AI assistant
 
-Nana is a grocery price assistant from [eezly](https://eezly.com) for **Canada, the United States, France and the United Kingdom**. It answers from real, current shelf prices at the major grocery chains in each country.
+Nana is a grocery price assistant from [eezly](https://eezly.com) for **the United States, Canada, the United Kingdom and France**. It answers from real, current shelf prices at the major grocery chains in each country.
 
 Connect Nana to the AI assistant you already use, then ask things like:
 
-- *What do 4 litres of milk cost at each grocery chain in Ontario this week?*
-- *Which grocery deals are on this week near ZIP code 10001?*
+- *What do 4 litres of milk cost at each grocery chain in Ontario?*
+- *Which grocery deals are on now near ZIP code 10001?*
 - *Combien coûtent une baguette, 6 œufs et un litre de lait dans les supermarchés près de 75011 ?*
 - *What would milk, a dozen eggs, bread and bananas cost at the supermarkets near SW1A 1AA?*
 - *Add 2 litres of milk and a loaf of bread to my grocery cart, then tell me which of my stores is cheapest for the whole cart.*
@@ -28,7 +28,7 @@ Nana is a **hosted** MCP server. There is nothing to install or run: you add one
 
 - **Prices near you:** what a product costs at the stores near a postal code, ZIP code or postcode, chain by chain.
 - **The cheapest store for a whole list:** line by line, with sizes and pack counts read correctly (a box of 6 eggs, a 12-pack).
-- **This week's deals:** compared with the regular shelf price.
+- **Current deals:** compared with the regular shelf price.
 - **Regions compared:** a basket of staples across regions, by unit price (per litre, kilogram or item).
 - **Your list and cart (signed in):** Nana keeps your grocery list and cart across conversations and tells you which of your stores is cheapest for it.
 
