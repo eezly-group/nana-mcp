@@ -1,5 +1,7 @@
 <p align="center"><img src="logo/nana-192.png" width="128" alt="Nana"></p>
 
+<p align="center"><a href="https://m8ven.ai/mcp/eezly-group-nana-mcp-x8h2xm?s=readme"><img src="https://m8ven.ai/badge/mcp/eezly-group-nana-mcp-x8h2xm?v=3fc64500d7497b794cdb1e1f4b6279a4" alt="M8ven Score"></a></p>
+
 # Nana: grocery prices, deals and carts for your AI assistant
 
 Nana is a grocery price assistant from [eezly](https://eezly.com) for **Canada, the United States, France and the United Kingdom**. It answers from real, current shelf prices at the major grocery chains in each country.
