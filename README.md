@@ -20,7 +20,7 @@ Nana is a **hosted** MCP server. There is nothing to install or run: you add one
 |---|---|
 | MCP server URL | `https://api.eezly.app/mcp` |
 | Transport | Streamable HTTP |
-| Sign-in | OAuth 2.1 with PKCE and dynamic client registration; you sign in with your email and a one-time code |
+| Sign-in | OAuth 2.1 with PKCE and dynamic client registration; you sign in with your email and a one-time code. No API key needed. |
 | Registry | [`app.eezly/nana`](https://registry.modelcontextprotocol.io/v0.1/servers?search=app.eezly/nana) in the official MCP Registry |
 | Price | Free to use. Nana takes no payments. |
 
